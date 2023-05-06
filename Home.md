@@ -36,7 +36,7 @@ For more information on how to use the extensions, check out the documentation i
 
 # Contributing
 
-We welcome contributions to the SwiftUIExtensions repository! If you want to contribute, please see our [Contributing Guidelines](guidelines) for more information on how to get started.
+We welcome contributions to the SwiftUIExtensions repository! If you want to contribute, please see our [Contributing Guidelines](Contributing-Guidelines) for more information on how to get started.
 
 # Support
 
