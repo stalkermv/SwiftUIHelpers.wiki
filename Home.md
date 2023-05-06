@@ -42,4 +42,4 @@ We welcome contributions to the SwiftUIExtensions repository! If you want to con
 
 If you have any questions or issues with the Swift Extensions library, please don't hesitate to [submit a bug report](issues) or [contact us](contact). We'll do our best to help you out!
 
-Thank you for using SwiftUIExtensions, and happy coding!
+Thank you for using SwiftUIHelpers, and happy coding!
